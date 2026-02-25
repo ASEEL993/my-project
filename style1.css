@@ -1,0 +1,17 @@
+body {
+  
+  background-color: #eef2f7;
+  font-family: Arial, Tahoma;
+  direction: rtl;
+}
+.navbar {
+  display: flex;        /* يخلي الروابط أفقية */
+  gap: 20px;            /* مسافة بين الروابط */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+

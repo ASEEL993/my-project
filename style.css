@@ -1,0 +1,14 @@
+body
+{
+
+background-color: blanchedalmond;
+ background-size: cover;
+}
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+}
